@@ -1,0 +1,57 @@
+{
+  "repo_count": 1,
+  "repos": [
+    {
+      "repo": "workspace",
+      "path": "/home/ros/.openclaw/workspace",
+      "file_count": 54,
+      "line_count": 7176,
+      "top_extensions": [
+        [
+          ".md",
+          26
+        ],
+        [
+          ".json",
+          15
+        ],
+        [
+          ".py",
+          10
+        ],
+        [
+          ".sh",
+          3
+        ]
+      ],
+      "largest_files": [
+        "reports/signals/signals-20260308.json",
+        "reports/signals/signals-latest.json",
+        "skills/academic-deep-research/SKILL.md",
+        "memory/2026-03-08.md",
+        "skills/academic-deep-research/example.md",
+        "apps/offline_signal_collector.py",
+        "skills/automation-workflows/SKILL.md",
+        "scripts/daily_tech_digest.py"
+      ]
+    }
+  ],
+  "combined_top_extensions": [
+    [
+      ".md",
+      26
+    ],
+    [
+      ".json",
+      15
+    ],
+    [
+      ".py",
+      10
+    ],
+    [
+      ".sh",
+      3
+    ]
+  ]
+}
